@@ -1,0 +1,2 @@
+# osmeilyn_delacruzbaldera_PM_2026_c1
+Repositorio de clases programacion para mecatronica
